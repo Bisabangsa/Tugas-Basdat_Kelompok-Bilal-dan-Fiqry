@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #2dae48;
+    font-family: sans-serif;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.logo-section {
+    margin-right: 100px;  
+}
+
+.logo-section img {
+    width: 300px; /* atur sesuai kebutuhan */
+    height: auto;
+}
+
+.form-section {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    min-width: 300px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #2dae48;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
